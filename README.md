@@ -62,6 +62,16 @@ Concepts used:
 * Conditional operators
 * Input validation
 
+5. Restaurant Ordering & Billing System
+A Python program that collects customer details and food orders, calculates item totals and subtotal, applies discounts, checks payments, generates receipts, and classifies orders.
+
+Concepts Used:
+- Variables and user input
+- Data types
+- Arithmetic operations
+- Conditional statements
+- Nested if statements
+
 About Me
 
 I am a beginner Python learner passionate about developing my programming skills through practical projects.
