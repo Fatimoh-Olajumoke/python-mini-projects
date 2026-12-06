@@ -50,6 +50,18 @@ Skills Practised
 * Problem-solving
 * Logical thinking
 
+4. Student Grade Calculator
+
+A beginner-friendly Python program that accepts a student’s name and examination score, validates the score, and assigns a grade based on predefined grading criteria.
+
+Concepts used:
+
+* User input
+* Integer data type
+* If, elif and else statements
+* Conditional operators
+* Input validation
+
 About Me
 
 I am a beginner Python learner passionate about developing my programming skills through practical projects.
